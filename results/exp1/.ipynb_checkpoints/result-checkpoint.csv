@@ -1,0 +1,4 @@
+epochs,train_loss,train_acc,train_f1_macro,train_f1_micro,test_loss,test_acc,test_f1_macro,test_f1_micro
+0,1.5537185095765096,tensor(0.4219, device='cuda:0'),tensor(0.4164),tensor(0.4219),1.324380944046793,0.5078,tensor(0.4999),tensor(0.5078)
+1,1.0792213931412953,tensor(0.6094, device='cuda:0'),tensor(0.6072),tensor(0.6094),1.023669171182415,0.6275,tensor(0.6146),tensor(0.6275)
+2,0.8561438317494015,tensor(0.6965, device='cuda:0'),tensor(0.6957),tensor(0.6965),1.177677934682822,0.6151,tensor(0.6198),tensor(0.6151)

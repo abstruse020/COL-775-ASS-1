@@ -1,0 +1,1 @@
+epochs,train_loss,train_acc,train_f1_macro,train_f1_micro,test_loss,test_acc,test_f1_macro,test_f1_micro

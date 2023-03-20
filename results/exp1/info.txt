@@ -1,0 +1,1 @@
+exp set:exp1,description:Q1.1b, Vanila SGD optim, no scheduler,lr:0.1,summary_writer_path:runs/exp1_20230312_204615
