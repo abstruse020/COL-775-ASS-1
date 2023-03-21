@@ -1,0 +1,1 @@
+exp set:Q1_1_2_c,description:Q1.1.2c, Adam , StepLr scheduler 0.5 after 5 steps,lr:0.1,summary_writer_path:runs/Q1_1_2_c_20230320_192520

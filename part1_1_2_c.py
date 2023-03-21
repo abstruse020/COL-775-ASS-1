@@ -21,7 +21,7 @@ from torch.optim.lr_scheduler import StepLR, ReduceLROnPlateau, MultiplicativeLR
 
 def main():
     experiment_set = 'Q1_1_2_c'
-    description = "Q1.1.2c, Adam , StepLr scheduler 0.5 after 3 steps"
+    description = "Q1.1.2c, Adam , StepLr scheduler 0.5 after 5 steps"
     tb_tag = "AdamStepLr"
 
     lr = 0.1
@@ -92,7 +92,7 @@ def main():
     
     criterion = nn.CrossEntropyLoss()
     optimizer = optim.Adam(model.parameters(), lr = lr, betas=[0.9, 0.999])    
-    scheduler = StepLR(optimizer, step_size=3, gamma=0.5)    
+    scheduler = StepLR(optimizer, step_size=5, gamma=0.5)    
 
     ## Training the model
 
